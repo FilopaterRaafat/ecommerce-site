@@ -1,0 +1,23 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/register
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: filopater
+      disabled: false
+    - type: text
+      key: email
+      value: filopater@test.com
+      disabled: false
+    - type: text
+      key: password
+      value: filo_2002
+      disabled: false
+    - type: text
+      key: password_confirmation
+      value: filo_2002
+      disabled: false
+order: 1000

@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/books
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Clean Code\",\r
+
+    \    \"author\": \"Robert Martin\",\r
+
+    \    \"price\": 250.50,\r
+
+    \    \"category_id\": 1\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 4|93OfBDP4n0o8qSHYFwC8VCMZDBdywOeYuEyRpDUB31818af7
+order: 6000
