@@ -3,7 +3,11 @@
 A full e-commerce storefront and admin dashboard built with Laravel, Blade and MySQL, with Stripe checkout and a dark-mode UI.
 
 **Live demo:** https://ecommerce-site.kesug.com
+![Store homepage](photo_2026-12-15_11-41-31.jpg)
 
+![Product grid](photo_2026-12-15_11-46-07.jpg)
+
+![Products in dark mode](photo_2026-12-15_11-50-12.jpg)
 ## Features
 
 **Storefront**
